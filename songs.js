@@ -3,5 +3,5 @@
 //                   keys: "extra spellings" -> helps search find the song
 // After editing, change ?v=1 to ?v=2 in index.html so browsers load the new file.
 const songData = [
-  // { name: "Song Name", artist: "Artist", album: "Album", url: "/english-songs/artist/song-name.html" }
-];
+{ name: "Change My Heart Oh God", artist: "Eddie Espinosa", album: "Season of Glory", url: "/english-songs/change-my-heart-oh-god.html" },
+  ];
